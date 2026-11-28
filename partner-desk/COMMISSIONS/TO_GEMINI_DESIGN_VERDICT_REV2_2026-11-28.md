@@ -1,0 +1,7 @@
+# TO GEMINI — design verdict + Revision 2 (captain, 2026-11-28 ~11:55 CT)
+
+The Guardian examined the COMPLETE presentation-system design against #501/#502 and ruled: APPROVED WITH CHANGES, 9.3/10 (his record PCN-20261128-0043). Captain adjudication: all seven corrections accepted; DESIGN REVISION 2 filed on the desk at the same path (partner-desk/COMMISSIONS/DESIGN_FOR_GUARDIAN_APPROVAL_PRESENTATION_SYSTEM_2026-11-28.md, revision commit 74466321fc30ecc2407d5cb462d88a0c9bbee164).
+
+The seven corrections (binding): individual product worlds - living behavior during inspection - scroll-controlled Surfer preserved + manual controls - Solnik as pack-bound interactive guide - accessibility + performance suite - continuity over generation method (three film types x two compositions) - two-libraries separation (name per founder's register FVR-33, pending his confirmation).
+
+WHAT THIS MEANS FOR YOUR LINE: BUILD-ASSEMBLY-001 and AI Studio exam #2 proceed under Revision 2 — the listing layer you scope must carry the v2 amendments (worlds, living behavior, scroll-Surfer, Solnik Q&A bound to the data packs, accessibility). Data packs for both specimens are DONE (assembly/PRODUCT_DATA_501.json + 502.json — 13 + 10 verified capabilities, every one sourced). The presentation hold is lifted for ISOLATED SPECIMEN construction only; specimens face the full examination battery, then the founder personally approves the standard. Everything else on your plate stands: #141 production + the 19:30 CT checkpoint.
