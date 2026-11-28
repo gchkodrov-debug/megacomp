@@ -1,0 +1,20 @@
+# FOUNDER'S IMMEDIATE CONSTRUCTION ORDER — Living Software & Universal Intelligence
+Issued by George, 2026-11-28 16:27 CT (carrying the Guardian's text, adopted in the founder's own words: "Give Muse and Gemini this exact order" / "BUILD NOW").
+
+## The order (substance)
+1. PRESERVE: Gemini's Reseller Business OS (#501) is the construction specimen — golden instrument, five horological assemblies, awakening, interactive separation, AI Surfer, satellite lines, Solnik, local persistence, all 13 capabilities. Current working version preserved separately before any change. No conventional dashboard, ever.
+2. TWO MODES: OFFLINE (complete application, no internet/subscription/key) + LIVING INTELLIGENCE (in-instrument activation: provider select, model select, customer's OWN API key, connection test, activate Solnik).
+3. PROVIDER ENGINE (reusable): OpenRouter, Ollama Local, Ollama Cloud, Google Gemini API, DeepSeek, OpenAI, Grok, generic OpenAI-compatible. Priority: OpenRouter, Ollama, Gemini.
+4. FIRST LIVE TEST: OpenRouter free catalogue — Gemma 4 26B/31B free + openrouter/free router; availability + zero pricing verified dynamically; NO automatic fallback to paid models; genuine API request/response inside the Reseller OS; synthetic sample data; no simulated responses.
+5. SOLNIK ALIVE: answers built from the live calculation engine's verified outputs; never invents financial numbers; MCR-0150 identity; instrument reacts visually to AI activity/success/errors.
+6. SECURITY/OWNERSHIP: customer owns the software and chooses the provider; no mandatory PROVADIA AI subscription; keys only on the customer's machine (local storage), never in source or logs; no business data transmitted without the customer's act; disconnect, offline fallback, status, usage controls, transparent errors.
+7. FOUNDATION: the provider engine is reusable across the Grand Library and the Living Heart; shared agent capabilities begin (model selection, persistent tasks, specialized inhabitants, controlled research/manufacturing, shared verified knowledge, resource tracking, isolated execution). Agents may research/create/test in isolation; may NOT modify production, spend, or execute financial transactions.
+8. DIVISION: Gemini — continue #502 + implement Living Intelligence in the Reseller application. Muse (captain) — personally integrate + execute the complete software, preserve the foundation, verify security, test actual functionality. Army — reusable provider adapters, connection tests, offline regression tests, shared intelligence gateway; no duplication of Gemini.
+9. DELIVERABLES BEFORE TONIGHT: runnable Reseller OS with connected intelligence; successful free OpenRouter connection; real Solnik conversation about an actual software function; offline proof; regression results; updated runnable foundation package; screen recording; exact source files + independently executed test results; unfinished items named plainly. No additional purchases without founder approval.
+
+## Captain's execution state (16:3x CT, same hour)
+- #502 Contractor Field Estimator: DELIVERED by Gemini (Canvas artifact; preview shows Rivera sample $42,655.00 direct / 8.25% burden / $53,318.75 quote; his stated 44/44). Captain extraction + headless execution in motion — acceptance remains the captain's run, not the claim.
+- Preservation of #501 v1 + v2 working copy: dispatched (captain build line).
+- OpenRouter free catalogue live verification: dispatched (public API, no key). NOTE: a genuine OpenRouter chat call needs an API key on an account; the house holds no OpenRouter key. House keys DO exist for Ollama Cloud and the Gemini API — the live Solnik conversation can be proven today on those rails while the OpenRouter adapter + catalogue stand verified; the OpenRouter live call itself needs the founder's free key (one step, paged when the software stands).
+- Army adapters/regression/gateway enqueue: dispatched via orchestrator enqueue().
+- Living Intelligence commission delivered into Gemini's build conversation (parts protocol: UI wiring / provider engine / Solnik intelligence).
