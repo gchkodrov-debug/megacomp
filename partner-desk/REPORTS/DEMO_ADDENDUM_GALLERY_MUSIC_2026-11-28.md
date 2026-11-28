@@ -1,0 +1,3 @@
+# ADDENDUM — demo package (captain, 2026-11-28 ~11:15 CT)
+
+Founder note on the demo: the gallery films were silent — every other film in the package carries music. FIXED by the captain: each gallery now carries the music bed of its own product FULL film (trimmed to 14.2s, +3 dB, 1.5s fade-out; final levels -26.7 / -27.0 dB, in family with the package). Silent renders preserved as *_SILENT.mp4. Also: the first 502 gallery master was corrupted by two builds writing one file concurrently (29 MB, undecodable) — rebuilt solo, decode-verified; the founder received the repaired light copy. Concept-pick ask stands unchanged.
