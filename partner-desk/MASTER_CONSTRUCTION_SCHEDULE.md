@@ -6,7 +6,7 @@ POSITION (2026-11-29): 423 named catalogue entries · 2 working software specime
 
 ## LINE 1 — SOFTWARE ENGINEERING
 - ✅ COMPLETED: #501 certified engine + its Living Listing LIVE (eleven elements) · #502 offline build (captain PASS 44/44) · Shared Living Intelligence engine integrated, consent repair execution-verified · Grand Library LIVE (Arrival · Discovery · Listing · Awakening) · public catalogue.json LIVE · permanent product IDs assigned to all 421 entries.
-- 🔨 ACTIVE: Gemini 1 — #502 completion incl. the intelligence-export repair (PCN-0006) · Gemini 2 — universal product integration engine · Captain — ProvadiaCinema v1.2 corrections (PCN-0023).
+- 🔨 ACTIVE: Gemini 1 — #502 completion incl. the intelligence-export repair (PCN-0006) · Gemini 2 — universal product integration engine · Captain — collecting the recovery sweeps + product briefs (below).
 - ⛔ BLOCKED: #501's intelligence gate — waits on the founder's OpenRouter test (tonight, F-02) · purchasing — the founder's separate authorization (not asked, not assumed).
 - ⏭ NEXT THREE: (1) on Gemini 1's landing: captain integrates #502 → deploys → founder tests → the product-comparison build unlocks · (2) on Gemini 2's landing: captain integrates the universal engine → Guardian examines · (3) #503 construction opens from the first verified product brief/spec.
 
@@ -30,15 +30,15 @@ POSITION (2026-11-29): 423 named catalogue entries · 2 working software specime
 
 ## LINE 5 — GUARDIAN EXAMINATION
 - ✅ COMPLETED: examinations through PCN-0023; PCN-0020's findings fully corrected + execution-verified + live.
-- 🔨 ACTIVE: PCN-0023 corrections (captain) — engine v1.2, catalogue wording (DONE 2026-11-29: offline-core wording corrected at source, pool entries carry honest availability), FVR-34 lane reconciliation.
-- ⏭ NEXT: Guardian examines v1.2 + the ID assignment + ORCH-0164's crosswalk on landing.
+- ✅ COMPLETED (2026-11-29 ~11:31): PCN-0023 corrections — ProvadiaCinema v1.2 + listing fixes, CDP battery FULL PASS on the Guardian's own test list, deployed LIVE byte-identical; catalogue wording synchronized in BOTH #501 records (his catch); FVR-34 lanes reconciled per-lane.
+- ⏭ NEXT: Guardian examines v1.2 + the ID assignment (his independent catalogue check already CONFIRMED 423/423) + ORCH-0164's crosswalk on landing.
 
 ## FOUNDER — TONIGHT (from the Guardian's checklist, statuses by the Captain)
 - F-01 Sign into both Flow accounts — ✅ DONE (founder's hand; balances verified from the accounts: Account 1 = 8,210 · Account 2 = 7,652 · both reset Dec 23).
 - F-02 OpenRouter test inside #501 — ⏭ TONIGHT (his step, one at a time; PASS closes #501's intelligence gate).
 - F-03 Check Gemini 1's #502 — on his landing (not before; no waiting).
 - F-04 Receive Gemini 2's engine — on his landing.
-- F-05 Generate D-2 — 🔨 IN PRODUCTION (fired by the Captain in the Account-2 browser under the founder's one-browser ruling; the founder's remaining step is to view and rule on the landing).
+- F-05 Generate D-2 — 🔨 IN PRODUCTION on Account 2 (the founder signed that browser in himself; the first browser's attempts were refused by Flow with ZERO credits spent). The founder's remaining step is to view and rule on the landing.
 - F-06 Keep both video lines moving — 🔨 ACTIVE (queue + 20 briefs flowing).
 
 ## THE ROAD (workstreams — parallel, not sequential gates)
