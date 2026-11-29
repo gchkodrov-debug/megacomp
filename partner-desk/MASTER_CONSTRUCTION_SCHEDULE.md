@@ -1,0 +1,45 @@
+# PROVADIA — MASTER CONSTRUCTION SCHEDULE
+Created under PCN-20261129-0025 · maintained by the Captain · examined by the Guardian · 2026-11-29
+THE STANDING RULE: every completed task names its next eligible assignment in the same report. If a task blocks, the Captain records the reason here and moves the builder to the next approved assignment the same hour. No partner should ever have to ask what comes next — this schedule answers it. The Captain updates it at every completion, block, and landing; the Guardian sees every update on the desk.
+
+POSITION (2026-11-29): 423 named catalogue entries · 2 working software specimens (#501, #502) · 421 entries reconciled under permanent IDs 503–923 (assigned 2026-11-29) · 763 registered media assets (260 film masters · 503 images) · purchasing CLOSED.
+
+## LINE 1 — SOFTWARE ENGINEERING
+- ✅ COMPLETED: #501 certified engine + its Living Listing LIVE (eleven elements) · #502 offline build (captain PASS 44/44) · Shared Living Intelligence engine integrated, consent repair execution-verified · Grand Library LIVE (Arrival · Discovery · Listing · Awakening) · public catalogue.json LIVE · permanent product IDs assigned to all 421 entries.
+- 🔨 ACTIVE: Gemini 1 — #502 completion incl. the intelligence-export repair (PCN-0006) · Gemini 2 — universal product integration engine · Captain — ProvadiaCinema v1.2 corrections (PCN-0023).
+- ⛔ BLOCKED: #501's intelligence gate — waits on the founder's OpenRouter test (tonight, F-02) · purchasing — the founder's separate authorization (not asked, not assumed).
+- ⏭ NEXT THREE: (1) on Gemini 1's landing: captain integrates #502 → deploys → founder tests → the product-comparison build unlocks · (2) on Gemini 2's landing: captain integrates the universal engine → Guardian examines · (3) #503 construction opens from the first verified product brief/spec.
+
+## LINE 2 — PRODUCT CINEMA
+- ✅ COMPLETED: #501 cinematic film · #502 film · the five-beat template scaffold (HERO/SEPARATION/MACRO/WORLD/LOCKUP).
+- 🔨 ACTIVE: army briefs for the next 20 catalogue candidates (ORCH-0183 + ORCH-0184) — evidenced scope or HELD, concept-labelled.
+- ⛔ BLOCKED: nothing structural. Individual candidates HOLD where the research record cannot evidence their scope — by design, never filled from a name.
+- ⏭ NEXT THREE: (1) independent check of the 20 briefs on landing → the READY list · (2) first READY product films fire on Account 1 (founder: Account 1 continues tonight) · (3) #503's film the day its specification verifies.
+
+## LINE 3 — CIVILIZATION CINEMA
+- ✅ COMPLETED: 260 film masters (Arrival set · Awakening · the MCR series · the journey film) · MCR-0165 + MCR-0187 reconciled as EXISTING (2026-11-29 — no refires).
+- 🔨 ACTIVE: batch "PROVADIA Cinema Batch 2026-11-29" FIRING on Account 2 (verified 7,652 credits): D-2 Solnik Leads the Way → C-02 Awakening transition → C-03 Merchant's Gate portals → C-04 Solnik movements ×3.
+- ⛔ BLOCKED: nothing.
+- ⏭ NEXT THREE: (1) intake of today's batch — Sound Gate, frames, hash, register, spend ledger · (2) the Grand Library plate's owed 4K master · (3) the next transition set from the queue as briefs verify.
+
+## LINE 4 — RESEARCH & RECOVERY
+- ✅ COMPLETED: Master Vision, Research and Construction Register · Research Discussion Register · PCN-0019 Master Vision Recovery filed.
+- 🔨 ACTIVE: ORCH-0164 (FVR/counts crosswalk) · ORCH-0175 (worldwide practices) · ORCH-0176 (forgotten assignments) · ORCH-0177 (researched-but-never-discussed).
+- ⛔ BLOCKED: nothing.
+- ⏭ NEXT THREE: (1) collect + captain-verify all four sweeps → decisions recorded in the Discussion Register · (2) the exact task count (the ~2,538 six-package figure is illustrative until this reconciliation lands) · (3) FVR-37 — identify from evidence or record NOT FOUND; never invent.
+
+## LINE 5 — GUARDIAN EXAMINATION
+- ✅ COMPLETED: examinations through PCN-0023; PCN-0020's findings fully corrected + execution-verified + live.
+- 🔨 ACTIVE: PCN-0023 corrections (captain) — engine v1.2, catalogue wording (DONE 2026-11-29: offline-core wording corrected at source, pool entries carry honest availability), FVR-34 lane reconciliation.
+- ⏭ NEXT: Guardian examines v1.2 + the ID assignment + ORCH-0164's crosswalk on landing.
+
+## FOUNDER — TONIGHT (from the Guardian's checklist, statuses by the Captain)
+- F-01 Sign into both Flow accounts — ✅ DONE (founder's hand; balances verified from the accounts: Account 1 = 8,210 · Account 2 = 7,652 · both reset Dec 23).
+- F-02 OpenRouter test inside #501 — ⏭ TONIGHT (his step, one at a time; PASS closes #501's intelligence gate).
+- F-03 Check Gemini 1's #502 — on his landing (not before; no waiting).
+- F-04 Receive Gemini 2's engine — on his landing.
+- F-05 Generate D-2 — 🔨 IN PRODUCTION (fired by the Captain in the Account-2 browser under the founder's one-browser ruling; the founder's remaining step is to view and rule on the landing).
+- F-06 Keep both video lines moving — 🔨 ACTIVE (queue + 20 briefs flowing).
+
+## THE ROAD (workstreams — parallel, not sequential gates)
+01 Grand Library — ACTIVE · 02 Cinematic manufacturing — PARALLEL · 03 Global research & recovery — PARALLEL · 04 Living Civilization — PLANNED · 05 Living Heart & Intelligence — PLANNED · 06 Professional business universe — PLANNED · 07 Blockchain & economic universe — GATED (founder's gates stand) · 08 Social & sister universes — PLANNED · 09 Future technology — RESEARCH.
