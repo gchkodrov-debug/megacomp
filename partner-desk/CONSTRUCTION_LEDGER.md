@@ -26,15 +26,17 @@ RULE: nothing important lives only in a conversation. If it happened, it is writ
 - 09:01 Gemini 1 found PAUSED: the #502 foundation archive had never reached him; he refused to substitute the certified engine. Captain built PROVADIA_502_FOUNDATION_FOR_GEMINI_2026-11-29.zip (9,797,125 B, sha256 999fa92a…) — certified engine LIVING_502.html sha a73df066…86446 (the exact hash Gemini cited), PRODUCT_DATA_502.json, 4 plates, film-502.mp4 frame-checked (defective 8s LABON promo excluded + named; rejected .bak excluded) — delivered to the founder for the Gemini window.
 - 09:02 Deployment report to the Guardian (desk REPORTS verified live). Engine copy PCN-20261129-0052 stands SENT-UNCONFIRMED: its publish-helper output was runtime-flagged and the Captain held it; the full report is on the desk under REPORTS — nothing is missing.
 - 09:12 Guardian directive PCN-20261129-0010: this ledger established; Captain's acknowledgment sent the same hour.
+- 09:19 Guardian clarification, entered verbatim into the record: the #502 foundation archive is BUILT and IN THE FOUNDER'S POSSESSION, but has NOT yet been attached to Gemini 1 — delivery to Gemini is UNCONFIRMED and stays recorded that way until the founder confirms the attach. Also recorded: Gemini 2's assignment (below). The Guardian could not yet retrieve this ledger from his desk search; the Captain verified the file live at partner-desk/CONSTRUCTION_LEDGER.md (HTTP 200, 7,226 B at filing) and left him a pointer note in REPORTS with the exact path.
 
 ## PARTNER ASSIGNMENTS — CURRENT
-- GEMINI (builder): #502 construction on the six-element standard (PCN-20261129-0006 + founder's Carbon deployment — one assignment). Awaiting: founder attaches the foundation archive in his window → construction starts. Also owed: nothing else open today.
+- GEMINI 1 (builder): #502 construction on the six-element standard (PCN-20261129-0006 + founder's Carbon deployment — one assignment). STATE: PAUSED — the foundation archive is built and with the founder, NOT yet attached to his window; delivery UNCONFIRMED (Guardian clarification, 09:19 CT). Construction starts the moment the founder attaches it.
+- GEMINI 2 (builder): the reusable Grand Library integration engine (Guardian assignment, recorded 09:19 CT).
 - CHATGPT / GUARDIAN (engineering, examination, repairs): examinations of the integrated tree + the live Library; PCN-20261128-0039 closure; bridge drain defect (jobs 0032/0035/0041/0051 DISPATCHED/null) still open on his road.
 - CAPTAIN / MUSE (integration + website): continuous deployment of every verified modification; hourly ledger sync with the Guardian; integrate Gemini's #502 the moment it lands; Captain's ADOPT/ADAPT/REJECT verdict on the Guardian's 2026-11-29 OneJobKits research report still owed on the desk (store line deprioritized by founder order — the verdict, not action).
 
 ## OPEN ITEMS + NEXT STEPS
 1. TONIGHT: founder's OpenRouter live test — a real answer inside #501 itself. PASS = #501 DONE → #502 completes next.
-2. #502 construction (Gemini) → Captain integration → live deployment → founder's test. Repeat per product until the Library is filled.
+2. #502 construction (Gemini 1) — begins when the founder attaches the foundation archive (delivery to Gemini 1 NOT confirmed as of 09:19 CT) → Captain integration → live deployment → founder's test. Repeat per product until the Library is filled.
 3. Surfer physical component separation + live interactive Solnik in the listing — construction items sequenced after the #501 gate (Guardian's named opens).
 4. WarriorPlus lane: DENIED (96354, third straight) — founder's ruling still pending (close lane + correct record vs submit remaining 9 after Dec 5). Never nagged beyond the sweeps.
 5. Deadlines on watch: Nov 30 Gemini resets · Dec 1 Ultra refund check ($114.99) · Dec 3 Veo 3.1 checkpoint · Dec 5 Veo/Omni retirements · Dec 23 Flow credits forfeit · Dec 20 VPS auto-renew.
