@@ -2,7 +2,7 @@
 Created under PCN-20261129-0025 · maintained by the Captain · examined by the Guardian · 2026-11-29
 THE STANDING RULE: every completed task names its next eligible assignment in the same report. If a task blocks, the Captain records the reason here and moves the builder to the next approved assignment the same hour. No partner should ever have to ask what comes next — this schedule answers it. The Captain updates it at every completion, block, and landing; the Guardian sees every update on the desk.
 
-POSITION (2026-11-29): 423 named catalogue entries · 2 working software specimens (#501, #502) · 421 entries reconciled under permanent IDs 503–923 (assigned 2026-11-29) · 763 registered media assets (260 film masters · 503 images) · purchasing CLOSED.
+POSITION (2026-11-29): 423 named catalogue entries · 2 working software specimens (#501, #502) · 421 entries reconciled under permanent IDs 503–923 (assigned 2026-11-29) · 769 registered media assets (266 film masters · 503 images) · purchasing CLOSED.
 
 ## LINE 1 — SOFTWARE ENGINEERING
 - ✅ COMPLETED: #501 certified engine + its Living Listing LIVE (eleven elements) · #502 offline build (captain PASS 44/44) · Shared Living Intelligence engine integrated, consent repair execution-verified · Grand Library LIVE (Arrival · Discovery · Listing · Awakening) · public catalogue.json LIVE · permanent product IDs assigned to all 421 entries.
@@ -18,9 +18,9 @@ POSITION (2026-11-29): 423 named catalogue entries · 2 working software specime
 
 ## LINE 3 — CIVILIZATION CINEMA
 - ✅ COMPLETED: 260 film masters (Arrival set · Awakening · the MCR series · the journey film) · MCR-0165 + MCR-0187 reconciled as EXISTING (2026-11-29 — no refires).
-- 🔨 ACTIVE: batch "PROVADIA Cinema Batch 2026-11-29" FIRING on Account 2 (verified 7,652 credits): D-2 Solnik Leads the Way → C-02 Awakening transition → C-03 Merchant's Gate portals → C-04 Solnik movements ×3.
+- ✅ COMPLETED (2026-11-29 11:31): batch "PROVADIA Cinema Batch 2026-11-29" — ALL SIX films landed on Account 2 (144 credits, 7,652 → 7,508), intake passed (Sound Gate · frames · hashes in the queue ledger). D-2's Priority-1 gap is CLOSED. C-04c landed in Solnik's boy form — founder's ruling invited.
 - ⛔ BLOCKED: nothing.
-- ⏭ NEXT THREE: (1) intake of today's batch — Sound Gate, frames, hash, register, spend ledger · (2) the Grand Library plate's owed 4K master · (3) the next transition set from the queue as briefs verify.
+- ⏭ NEXT THREE: (1) the Grand Library plate's owed 4K master · (2) the next transition set from the queue as briefs verify · (3) Line 2's first READY product films on Account 1 tonight (founder's sequencing).
 
 ## LINE 4 — RESEARCH & RECOVERY
 - ✅ COMPLETED: Master Vision, Research and Construction Register · Research Discussion Register · PCN-0019 Master Vision Recovery filed.
