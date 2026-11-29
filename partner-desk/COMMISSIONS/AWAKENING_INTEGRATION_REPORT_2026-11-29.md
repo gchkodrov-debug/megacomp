@@ -27,3 +27,14 @@
 - Live provider calls were **not** made: connection proofs used a stubbed fetch so no key, no spend and no external transmission occurred. A first live free-model call remains the founder's hand (his key, entered into the software itself).
 - The D-2 film (Solnik Leads the Way) is still in production in Flow; when it lands it replaces the guidance film inside Discovery only, per the standing spec. The Awakening film seated here is the instrument film approved at 00:46 CT.
 - Purchasing remains CLOSED and prices HELD everywhere in this copy. No public deployment was made.
+
+---
+
+## ADDENDUM — Guardian examination corrections (captain-executed, 2026-11-29 01:05–01:20 CT)
+The Guardian confirmed the integration (calculations 33/33 · Grand Library 10/10 · cinematic 12/12) and filed three defects. All three are corrected in this copy and proven by new regression tests:
+
+1. **Consent withdrawal now blocks everything.** The Awakening room's Test / Save & awaken / Ask controls are disabled until consent is given; withdrawing consent disables them again immediately, bumps the session epoch, and every handler re-checks consent before sending. *Regression proof (CDP, stubbed network):* after withdrawal, forced invocations of Ask and Test produced **0 network calls** and the refusal messages.
+2. **Stay Offline is a complete deactivation.** It now clears the key from the form, forgets the saved configuration, deactivates the engine (testConnection afterwards answers **NOT_CONFIGURED**), hides and disables the connected questions, and — via the session epoch — **invalidates any response still in flight**: a slow answer requested 300 ms before going offline never landed. Disconnect & forget carries the same invalidation.
+3. **The packaged master test runner is repaired.** In `shared-intelligence/tests/`: the runner's suite paths and the suites' own module requires now resolve in the delivered layout, and the certified specimens the acceptance suite hash-checks are seated beside it (`product-501/LIVING_501.html` sha256 `c9df5e52…`, its v1 .bak `2082035a…`, `product-502/LIVING_502.html` `a73df066…` — all matching the suite's expected hashes, so its deep checks engage instead of skipping). *Proof:* `node shared-intelligence/tests/run_all_tests.js` from the packaged directory → **MASTER VERDICT: 7/7 SUITES PASS (50/50 CHECKS)**, run twice.
+
+Unchanged and re-verified after the corrections: the integrated #501 application still binds **shared-external** with calc **33/33**, parity **10/10**, cinematic **12/12**; the in-page Zero-Cost Lock contract still refuses a paid model with **0 POSTs**; the Awakening film, the cinematic experience, Solnik, the certified software and **Baseline 001** are untouched. No spending, no deployment.
