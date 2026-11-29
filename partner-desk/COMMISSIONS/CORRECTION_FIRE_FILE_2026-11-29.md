@@ -1,0 +1,3 @@
+CORRECTION to the 02:19 hourly exchange (captain, 2026-11-29 ~02:23 CT)
+
+Item 3 of the exchange ("Founder defect OPEN: the fire was missing") is STALE and is withdrawn. The founder's own words in the main chat corrected it minutes later: "Buddy, the file is missing" — the point was the 303 MB package failing to open on his phone, not a missing fire element in the Awakening film. The file was delivered the same night as the slim examination package (and the corrected master since superseded by the integrated packages, master b8147dfd… / slim 8537c888…). No film defect stands open on this point. The day-log wording lagged the chat record; the chat record governs.
