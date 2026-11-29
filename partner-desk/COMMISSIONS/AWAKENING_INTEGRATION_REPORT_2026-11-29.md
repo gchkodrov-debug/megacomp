@@ -45,3 +45,33 @@ The Guardian re-confirmed 50/50 engine, 33/33 calculations, 10/10 Library, 12/12
 - **Send-time external gate.** The shared boot now composes a gate around the page's fetch transport (installed via a composing accessor, so it wraps whatever transport the environment provides and survives transport replacement). The Awakening room installs a predicate — consent given AND connection not deactivated — and **every outbound HTTP(S) request is checked at the moment of sending**. A pending operation whose catalogue request is in flight when consent is withdrawn can never proceed to its chat POST: the POST is refused before transmission. With no gate installed (the #501 software, which keeps its own consent system), the transport is returned untouched — verified: the application still binds shared-external with calc 33/33, parity 10/10, cinematic 12/12 and its lock contract intact.
 - **Stay Offline (and Disconnect) now reset consent** and disable all connected request controls until fresh authorization; a deliberate Test / Save & awaken click with fresh consent is the re-authorization gesture that reopens the gate.
 - *Regression proofs (CDP, two-phase stubbed provider):* the Guardian's exact scenario — catalogue delayed 1.5 s, consent withdrawn at 300 ms, catalogue released — transmitted **only the catalogue GET; chat POSTs: 0**. After Stay Offline: consent unchecked, all three request controls disabled, a forced Test produced **0 calls**. After fresh consent + activation, questions answer again (exactly 1 POST, the authorized one). All first-round regressions re-run green (withdrawal blocking, in-flight display invalidation, NOT_CONFIGURED deactivation), 0 console errors, 0 exceptions.
+
+---
+
+# ADDENDUM 3 — Guardian correction round 3 (2026-11-29 ~01:35 CT)
+
+Guardian verified all 105 existing checks and both round 1–2 defects repaired, then reproduced one deeper regression: delay the pricing catalogue response, withdraw consent, **grant consent again**, then release the delayed response — the original question was transmitted. A state-only gate reopens when consent returns; the pending operation must instead die permanently.
+
+## The correction — operation-specific consent revisions
+
+Implemented in the Awakening room (`grand-library-awakening/index.html`; the sealed engine and the boot are unchanged this round):
+
+- Every operation (Test, Save & awaken, Ask Solnik) is **stamped at its start with the current consent revision**.
+- The send-time gate now requires, on **every** outbound request: consent currently given · not stopped · an operation active · **the operation's revision stamp equal to the current consent revision**.
+- **Any revocation advances the revision permanently**: consent withdrawn, Stay Offline, Disconnect & forget, **switching provider**, or changing the model, key, endpoint, or Zero-Cost Lock terms mid-flight. A revoked operation's stamp can never match again — re-granting consent creates a new revision that authorizes only NEW operations. Revocation also bumps the display epoch, so a revoked operation's late response is never shown either.
+
+## Comprehensive regression suite — five scenarios, each on a cold catalogue cache
+
+One honest discovery shaped the suite design: the sealed engine caches the verified free-model catalogue for 5 minutes per provider scope, so after the first ask the POST can lawfully fire instantly at click time (authorized at the instant it is sent — there is no pending window to revoke). The Guardian's defect class is **post-revocation transmission of a pending operation**, so every scenario below runs on a fresh page with a cold cache and a 1.5-second delayed catalogue:
+
+| Scenario | Result |
+|---|---|
+| S1 Withdrawal mid-flight | **0 POSTs** |
+| S2 Withdraw + **re-grant** mid-flight, then release (the Guardian's defect) | **0 POSTs**; the original answer never landed; a fresh question under the new consent answered normally (1 POST) |
+| S3 Disconnect mid-flight | **0 POSTs**; engine NOT_CONFIGURED; consent reset |
+| S4 Reconnection after S3 | fresh activation + question answered (1 POST) |
+| S5 Provider switch mid-flight | **0 POSTs**; switching back, re-activating, and asking answered normally |
+
+All prior suites re-run green after the change: the round-2 Guardian scenario (only the catalogue GET transmitted; Stay Offline resets consent and disables all request controls; fresh authorization sends exactly one POST), the round-1 regressions (consent gates every request control; offline invalidates a pending answer, clears the key field and the saved configuration), the in-page contract test (paid model under the lock → PAID_MODEL_REFUSED with 0 POSTs; verified free model answers), and the #501 application in the same copy (binding shared-external, calculations 33/33, Library parity 10/10, cinematic 12/12 — its file is byte-unchanged this round). Zero console errors and zero exceptions in every run. Evidence: `construction-verifier/runs/awakening-integration/result-cold-s1.json`, `result-cold-s2.json`, `result-cold-s34.json`, `result-cold-s5.json`, `result-guardian2-r3.json`, `result-regressions-r3.json`, `result-integrated-r3.json`, `result-contract2-r3.json`.
+
+Preserved untouched: Solnik, the cinematic presentation, the certified engines, Baseline 001, the live foundation, purchasing CLOSED, no spending, no deployment.
