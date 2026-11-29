@@ -23,7 +23,7 @@ The civilization · Grand Library (UNDER CONSTRUCTION — the Road's current pos
 Status discipline: an entry here means RECOVERED AND ON THE PLAN — never "built". Build state is proven only in the Construction Ledger with live evidence.
 
 ## PART 3 — THE FVR-34 ECONOMIC EXPANSION LANES
-1. Sovereign Business OS (#501 onward — the Library road, IN CONSTRUCTION) · 2. Book of Wants · 3. Proof of Delivery / Provenance Passport · 4. AI Software Hospital · 5. Specialized AI Workforce · 6. My PROVADIA HQ. Lanes 2–6: founded, not started; sequencing follows the Road (Library first).
+1. Sovereign Business OS (#501 onward — the Library road, IN CONSTRUCTION) · 2. Book of Wants — mechanism FOUNDED + LIVE as Solnik's Third Duty (2026-11-20); its global demand-discovery EXPANSION not started · 3. Proof of Delivery / Provenance Passport — PARTIAL: real test records + delivery passports exist in substance on the listings; the standalone mechanism not built · 4. AI Software Hospital — first ISOLATED specimen ordered in the FVR-34 construction order; not started · 5. Specialized AI Workforce — founded (CIV-059 resident line); capabilities not started · 6. My PROVADIA HQ — founded (CIV-095); not started. Lane states are stated per lane, precisely (PCN-20261129-0023 reconciliation — never as a blanket "not started"); sequencing follows the Road (Library first).
 
 ## PART 4 — RESEARCH (each item carries a decision or sits in the Discussion Register awaiting one)
 - The twelve listing enhancement mechanisms — decisions + statuses in the Research Discussion Register §A (two ruled BUILD NOW 2026-11-29: Version History — BUILT same day · public machine-readable catalogue — BUILT same day; comparison — BUILD when #502 completes).
