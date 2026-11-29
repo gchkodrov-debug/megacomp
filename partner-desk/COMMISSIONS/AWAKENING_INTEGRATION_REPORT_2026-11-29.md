@@ -1,0 +1,29 @@
+# INTEGRATION REPORT — The Awakening of Intelligence + Shared Engine + #501 Cinematic Application
+### Captain execution · 2026-11-29 · Isolated working copy (Baseline 001 untouched)
+
+## What was integrated
+1. **Gemini 2's Shared Living Intelligence engine (PCN-0141 FINAL)** — seated byte-identical in `shared-intelligence/` (providers `af6da85e…`, shim `f7855c58…`, gateway `14f8d6cd…`), with its tests, interface contracts and the Guardian security regressions carried alongside.
+2. **The latest #501 cinematic application** (Gemini 1's reconstruction, Guardian-passed 79/79 + 3/3 privacy) — seated in `product-501-cinematic/`. The captain inserted the real engine at the application's own marked drop-in slot; its socket now binds **shared-external** and the **simulated mock harness is replaced**. The delivered original remains untouched in the intake record (sha256 `24ea7f46…`); the integrated copy is sha256 `00076bd7…`.
+3. **Element VI — THE AWAKENING OF INTELLIGENCE** — new room `grand-library-awakening/`: the registered 4K film (sha256 `6860adb7…`, 3840×2160, 7.93 s, Sound Gate PASS native at −23.1 dB mean, Guardian visual examination 9.5/10) plays, and **when it ends, the five portals become the real connection interface**: OpenRouter · Google Gemini · DeepSeek · OpenAI · Grok (xAI) · Ollama Cloud · Ollama Local · any OpenAI-compatible provider — the customer's own key (this device only), explicit consent before anything is sent, the **Zero-Cost Lock** on by default, and a complete **offline** path. A saved awakening on the device travels into the #501 software, which binds the same engine and restores the same configuration.
+4. **Wiring** — Discovery's #501 card now leads to the Journey Chamber, the Living Software, and the Awakening; the Journey Chamber's latch bar gains **VI. Awakening of Intelligence**; the Library nav gains **The Awakening**.
+
+## Captain-executed test evidence (nothing here rests on a builder's word)
+| Test | Result |
+|---|---|
+| Engine package checksums (`sha256sum -c`) | **15/15 OK** |
+| Engine master suite (`node run_all_tests.js`) | **7/7 suites · 50/50 checks PASS** |
+| Zero-Cost Lock, Node isolation (stubbed fetch) | Paid model + lock → **PAID_MODEL_REFUSED, 0 POSTs** · Free model + lock → answered |
+| #501 app as delivered (mock harness), CDP | calc **33/33** · parity **10/10** · cinematic **12/12** · intelligence **24/24** = **79/79**, 0 console, 0 exceptions — the Guardian's result independently reproduced |
+| #501 app integrated, CDP | Socket **shared-external, isMockHarness = false** · calc **33/33** · parity **10/10** · cinematic **12/12** preserved |
+| #501 intelligence harness gates after drop-in | **19/24** — the 5 that no longer pass (gates 1, 5, 6, 10, 11) are the gates that tested the *simulated mock itself*; their real-engine counterparts are proven directly below |
+| Real-engine contract inside the integrated app (stubbed fetch) | Paid + lock → **PAID_MODEL_REFUSED, 0 POSTs** · Free + lock → answered · Unconfigured testConnection → **NOT_CONFIGURED**, never throws |
+| Awakening room, CDP | Engine loaded · **8 providers** · film-end → interface transition · consent gate blocks before consent · activation persists on-device · paid ask refused in the UI with **0 POSTs** · free ask answered · offline path forgets the key (storage cleared) · 0 console, 0 exceptions |
+| Discovery, CDP | Search "marketplace fees and profit" → #501 top; card links to the cinematic software + the Awakening |
+| Journey Chamber, CDP | Latch **VI. Awakening of Intelligence** present, correct target |
+| Baseline 001 | **Untouched** — certified #501 sha256 `c9df5e52…` verified unchanged |
+
+## Honest notes
+- The five mock-harness gates are superseded, not hidden: they asserted facts about the simulation the founder ordered replaced. Every behaviour they stood for (lock refusal, connection test, connected answers, continuity) is re-proven against the real engine above, except multi-turn continuity, which the engine's own acceptance suite covers (gateway Solnik grounded prompt + history handling, 50/50 suite).
+- Live provider calls were **not** made: connection proofs used a stubbed fetch so no key, no spend and no external transmission occurred. A first live free-model call remains the founder's hand (his key, entered into the software itself).
+- The D-2 film (Solnik Leads the Way) is still in production in Flow; when it lands it replaces the guidance film inside Discovery only, per the standing spec. The Awakening film seated here is the instrument film approved at 00:46 CT.
+- Purchasing remains CLOSED and prices HELD everywhere in this copy. No public deployment was made.
