@@ -44,3 +44,8 @@ POSITION (2026-11-29): 423 named catalogue entries · 2 working software specime
 
 ## THE ROAD (workstreams — parallel, not sequential gates)
 01 Grand Library — ACTIVE · 02 Cinematic manufacturing — PARALLEL · 03 Global research & recovery — PARALLEL · 04 Living Civilization — PLANNED · 05 Living Heart & Intelligence — PLANNED · 06 Professional business universe — PLANNED · 07 Blockchain & economic universe — GATED (founder's gates stand) · 08 Social & sister universes — PLANNED · 09 Future technology — RESEARCH.
+
+## LINE 6 — SOLNIK, LIVING INTELLIGENCE OF THE GRAND LIBRARY (PCN-20261129-0028 as corrected by PCN-20261129-0029 — founder's direct orders, 2026-11-29)
+- ✅ EXISTING (verified live 2026-11-29 12:06 CT — DO NOT REBUILD): the hosted brain `provadia-solnik-brain` on the Hostinger VPS (wss://brain.provadiacoin.com; /health ok — Gemini Achird TTS · faster-whisper STT · LLM live · knowledge.json · service-side memory) + provadia-solnik + provadia-shim, all active.
+- 🔨 ACTIVE (captain): attachment audit — the wss session/memory behavior, the STT endpoint service test, the three known debts (429 pacing · first-message drop · unified voice router).
+- ⏭ NEXT: the Discovery interface (composer + push-to-talk + read-aloud + product cards) in the integrated tree — prototype with mocked provider + offline catalogue search (no key) → the independent execution battery (text · mic denied · transcript · read-aloud · interruption · follow-up · selection → D-2/D-3 handoff · privacy · provider failure · iOS) → live under the DEPLOY-LIVE order. Film voice Job 4 untouched.
