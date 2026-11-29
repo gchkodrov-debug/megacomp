@@ -75,3 +75,29 @@ One honest discovery shaped the suite design: the sealed engine caches the verif
 All prior suites re-run green after the change: the round-2 Guardian scenario (only the catalogue GET transmitted; Stay Offline resets consent and disables all request controls; fresh authorization sends exactly one POST), the round-1 regressions (consent gates every request control; offline invalidates a pending answer, clears the key field and the saved configuration), the in-page contract test (paid model under the lock → PAID_MODEL_REFUSED with 0 POSTs; verified free model answers), and the #501 application in the same copy (binding shared-external, calculations 33/33, Library parity 10/10, cinematic 12/12 — its file is byte-unchanged this round). Zero console errors and zero exceptions in every run. Evidence: `construction-verifier/runs/awakening-integration/result-cold-s1.json`, `result-cold-s2.json`, `result-cold-s34.json`, `result-cold-s5.json`, `result-guardian2-r3.json`, `result-regressions-r3.json`, `result-integrated-r3.json`, `result-contract2-r3.json`.
 
 Preserved untouched: Solnik, the cinematic presentation, the certified engines, Baseline 001, the live foundation, purchasing CLOSED, no spending, no deployment.
+
+---
+
+# ADDENDUM 4 — Guardian's own implementation integrated (2026-11-29 ~01:55 CT)
+
+The Guardian implemented the consent-race repair himself (package `Guardian_Consent_Repair.zip`, delivered by the founder through the Drive Outbox, PCN-20261129-0002; the captain verified the package byte-for-byte against `GUARDIAN_PATCH_SHA256SUMS.txt`, 7/7 files OK, before touching anything). His note governs the merge: *"Do not apply on top of an independently edited version without merging and retesting."* That is what was done.
+
+## Reconciliation — what changed, what was superseded, what was preserved
+
+- **His design supersedes the captain's rounds 2–3 machinery for this defect**, and the captain's implementations were removed rather than stacked: the boot's global fetch gate (composing accessor + `setExternalGate`) and the Awakening page's consent-revision stamps are gone, replaced by his architecture — **a fresh engine per operation** (`ProvadiaShared.createOperation`), an **immutable authorization predicate + AbortSignal** checked at the actual send boundary inside a per-instance transport, **no page-global fetch override**. Every revocation (consent, offline, disconnect, provider switch, any configuration edit) aborts the operation's controller and invalidates its epoch permanently; provider switches additionally clear the key and reset consent; questions require a successful activation first; a failed activation no longer persists configuration; stale hidden base URLs are ignored for providers that do not use them.
+- **The one engine change is his, minimal and declared:** `provadia_providers.js` — the factory accepts an optional per-instance `fetch` transport (6 changed lines; default unchanged for every existing caller). **This file is therefore NOT byte-identical to the sealed PCN-0141 release** (sealed `af6da85e…` → Guardian implementation `bc393d72…`); both hashes are recorded here and in his sums file, exactly as he required. The sealed original remains preserved in the intake records.
+- Everything else in the foundation is byte-identical to the round-3 package: Discovery, the Arrival, the #501 cinematic application, specimens, media. Certified #501 (`c9df5e52…`) and #502 (`a73df066…`) specimens and Baseline 001 re-verified unchanged after the merge. His evidence bundle is preserved in the tree at `guardian-consent-repair/`, and his regression suite at `shared-intelligence/tests/guardian_awakening_consent.py`.
+- One behavior of his design, noted for the record (fails closed, safe direction): a configuration restored from this device's storage on a later visit still requires a fresh activation before questions can be asked.
+
+## Independent execution by the captain (nothing taken on his word)
+
+| Suite | Result |
+|---|---|
+| His Node master runner, merged tree | **7/7 suites, 50/50 checks** |
+| His browser regression suite (Playwright, captain's run) | **8/8 PASS** — withdraw · withdraw+regrant · offline+regrant · disconnect+reconnect · provider switch · model edit (all before the price response returns; zero leaked questions) · fresh authorized question · offline resets consent/key/saved config/controls |
+| Captain cold-cache scenarios S1–S5 on the merged tree | withdrawal **0 sends** · withdraw+regrant **0 sends** (fresh activation + question answered) · disconnect **0 sends**, NOT_CONFIGURED · reconnection answered · provider switch **0 sends** (switch back answered) |
+| Captain round-1 + round-2 suites re-run | consent gating, offline invalidation, Stay Offline consent reset + disabled controls, forced-request blocking — all green |
+| In-page contract test | paid model under the lock → PAID_MODEL_REFUSED, 0 POSTs · verified free model answers |
+| #501 application in the merged tree | binding **shared-external** (real engine, not the mock) · calculations **33/33** · Library parity **10/10** · cinematic **12/12** |
+
+Zero console errors and zero exceptions in every run. Combined with his suites, the Guardian's 113-check total (50 + 8 + 33 + 10 + 12) is independently reproduced. Evidence: `construction-verifier/runs/awakening-integration/result-merge-*.json`. No spending, no deployment, purchasing CLOSED.
