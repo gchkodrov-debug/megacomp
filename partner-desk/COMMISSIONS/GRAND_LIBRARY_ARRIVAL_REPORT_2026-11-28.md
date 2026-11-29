@@ -15,10 +15,10 @@ existing rooms. It is wired into the foundation: the Grand Library wrapper now c
 | # | Movement | Source | Format |
 |---|----------|--------|--------|
 | I | Arrival Through the City | MCR-0014 The Town Vista (dawn breaks over the town during the film) | 720 × 1280 |
-| II | The Approach | MCR-0047 The Library Entrance, first half (the facade, doors closed) | 720 × 1280 |
-| III | The Doors Open | MCR-0047, second half (caption swaps at 4.1 s as the doors open) | 720 × 1280 |
+| II | The Road to the Grand Library | **M-1 Road film** (landed 2026-11-29 00:02 CT — see update below) | **4K upscaled 3840 × 2160** |
+| III | The Doors Open | MCR-0047 The Library Entrance (caption swaps at 4.1 s as the doors open) | 720 × 1280 |
 | IV | Through the Interior | MCR-0045 The Stacks Crossing (two-storey aisle, light shafts) | 1920 × 1080 |
-| V | Solnik Appears | **Solnik Character Master** (landed tonight, founder-fired) | **native 4K 3840 × 2160** |
+| V | Solnik Appears | **Solnik Character Master** (landed tonight, founder-fired) | **4K upscaled 3840 × 2160** |
 | V→ | He Welcomes You | MCR-0150 Solnik Welcoming (canonical guide form, founder-approved hands) | 720 × 1280 |
 | VI | The Product Chambers | Interactive hall (Grand Library Hall plate) → #501 Journey Chamber · #501 Instrument · #502 Chamber · Library | — |
 
@@ -31,10 +31,24 @@ readyState 4) · skip-walk verified II → IV → V captions in order · finale 
 chambers shown, all four entry links correct, progress 100% · screenshots of the veil,
 Movement I, Movement V and the chambers examined by eye.
 
+## UPDATE — 2026-11-29 00:10 CT (M-1 LANDED + A LABEL CORRECTION)
+- **M-1 LANDED AND INTEGRATED.** The Guardian supplied two reference frames (town +
+  library, extracted from our own films) and the prompt; the founder fired it in Flow
+  Account 2 (Omni 1.2 Flash, 8 s, x1; 4K upscaled download, 50 credits).
+  File: `films/M1_ROAD_TO_GRAND_LIBRARY_4K_2026-11-29.mp4` — 40,931,529 B,
+  sha256 7817db34…, 3840 × 2160, 7.93 s, Sound Gate PASS (mean −18.2 dB).
+  Captain frame-verified the full arc: street-level glide through the dawn town →
+  the Library revealed → up the grand staircase → ends standing before the doors,
+  a seam of golden light between them — the exact frame MCR-0047 opens from.
+  Seated in the experience as the new Movement II; the player re-tested by execution
+  after the change (0 errors, full walk I→VI verified).
+- **CORRECTION (captain's error):** the Solnik Character Master was reported as
+  "native 4K". Flow's 4K download is an AI upscale of the 720p generation. The film
+  is 3840 × 2160 and remains the master of record — but it is **4K upscaled**, and
+  every label (this report, the experience's caption, the media update) is corrected.
+
 ## FOOTAGE MISSING — PRECISELY
-- **M-1 · The exterior approach.** No film travels from the town to the Library.
-  MCR-0047 begins already standing at the facade. Movement II is therefore the
-  facade itself, not a journey toward it.
+- ~~M-1 · The exterior approach~~ — **LANDED, see update above.**
 - **M-2 · The arrival at the chamber doors.** The Stacks Crossing ends mid-aisle;
   no film carries the visitor from the stacks to the chamber doors. Movement VI
   opens on the hall plate instead of arriving by film.
