@@ -20,7 +20,8 @@ POSITION (2026-11-29): 423 named catalogue entries · 2 working software specime
 - ✅ COMPLETED: 260 film masters (Arrival set · Awakening · the MCR series · the journey film) · MCR-0165 + MCR-0187 reconciled as EXISTING (2026-11-29 — no refires).
 - ✅ COMPLETED (2026-11-29 11:31): batch "PROVADIA Cinema Batch 2026-11-29" — ALL SIX films landed on Account 2 (144 credits, 7,652 → 7,508), intake passed (Sound Gate · frames · hashes in the queue ledger). D-2's Priority-1 gap is CLOSED. C-04c landed in Solnik's boy form — founder's ruling invited.
 - ⛔ BLOCKED: nothing.
-- ⏭ NEXT THREE: (1) the Grand Library plate's owed 4K master · (2) the next transition set from the queue as briefs verify · (3) Line 2's first READY product films on Account 1 tonight (founder's sequencing).
+- ⏭ NEXT THREE: (1) **D-3 "THE PRODUCT AWAKENS" (PCN-0027, founder's direct order)** — continuity examination first (D-2's final frame vs the existing scroll/parchment/rise masters), then ONE connective shot fires on Account 1 tonight; the full D-2 → D-3 → parchment → rise → listing chain browser-tested · (2) the Grand Library plate's owed 4K master · (3) Line 2's first READY product films on Account 1 tonight (founder's sequencing).
+- 🧪 CAPTAIN'S REGRESSION QUEUE (PCN-0026, Guardian-accepted v1.2 with two residual checks): skip-while-paused completion path · stale-callback token test (delayed promises, rapid switch/untie) · real-device 390 px pass (F07 tonight). Fix only if reproduced; blocks nothing.
 
 ## LINE 4 — RESEARCH & RECOVERY
 - ✅ COMPLETED: Master Vision, Research and Construction Register · Research Discussion Register · PCN-0019 Master Vision Recovery filed.
