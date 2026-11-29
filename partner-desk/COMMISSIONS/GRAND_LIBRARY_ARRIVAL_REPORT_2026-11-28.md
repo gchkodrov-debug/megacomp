@@ -1,0 +1,64 @@
+# GRAND LIBRARY — CINEMATIC ARRIVAL · BUILD REPORT
+Captain, 2026-11-28 23:47 CT · Guardian's order (via the founder, 23:38 CT)
+
+## WHAT WAS BUILT
+A runnable cinematic arrival experience: `grand-library-arrival/index.html` (+ `media/`).
+Open it, press **BEGIN THE ARRIVAL**, and the visitor travels the whole journey in one
+continuous sequence — crossfaded films, each film's own atmospheric sound, a caption
+(The Word) per movement, a movement rail (I–VI) to jump, pause / sound / skip / restart
+controls, keyboard control, a reduced-motion mode (poster + manual Continue, never a
+dead screen), and a finale inside the Product Chambers with live entry cards into the
+existing rooms. It is wired into the foundation: the Grand Library wrapper now carries
+"✦ The Arrival". Certified software untouched; nothing published; no spending.
+
+## THE SIX MOVEMENTS — FOOTAGE USED (all from the existing bank, frame-verified)
+| # | Movement | Source | Format |
+|---|----------|--------|--------|
+| I | Arrival Through the City | MCR-0014 The Town Vista (dawn breaks over the town during the film) | 720 × 1280 |
+| II | The Approach | MCR-0047 The Library Entrance, first half (the facade, doors closed) | 720 × 1280 |
+| III | The Doors Open | MCR-0047, second half (caption swaps at 4.1 s as the doors open) | 720 × 1280 |
+| IV | Through the Interior | MCR-0045 The Stacks Crossing (two-storey aisle, light shafts) | 1920 × 1080 |
+| V | Solnik Appears | **Solnik Character Master** (landed tonight, founder-fired) | **native 4K 3840 × 2160** |
+| V→ | He Welcomes You | MCR-0150 Solnik Welcoming (canonical guide form, founder-approved hands) | 720 × 1280 |
+| VI | The Product Chambers | Interactive hall (Grand Library Hall plate) → #501 Journey Chamber · #501 Instrument · #502 Chamber · Library | — |
+
+REJECTED during inventory: `solnik-introduction_take1.mp4` — the OLD brass-robot Solnik,
+not the canonical form; not used anywhere in the experience.
+
+## EXECUTION EVIDENCE (captain, headless Chromium, this build)
+0 console messages · 0 exceptions · Movement I verified playing (time advancing,
+readyState 4) · skip-walk verified II → IV → V captions in order · finale verified:
+chambers shown, all four entry links correct, progress 100% · screenshots of the veil,
+Movement I, Movement V and the chambers examined by eye.
+
+## FOOTAGE MISSING — PRECISELY
+- **M-1 · The exterior approach.** No film travels from the town to the Library.
+  MCR-0047 begins already standing at the facade. Movement II is therefore the
+  facade itself, not a journey toward it.
+- **M-2 · The arrival at the chamber doors.** The Stacks Crossing ends mid-aisle;
+  no film carries the visitor from the stacks to the chamber doors. Movement VI
+  opens on the hall plate instead of arriving by film.
+- **U-1 · 4K upgrades owed (not missing).** Movements I–IV and V-continued are
+  720 × 1280 / 1080p, below the 4K standard. Only Movement V is native 4K.
+  Per the standard's priority order (entrance first), MCR-0047 is first in line
+  when generation is directed. Nothing regenerated tonight (no spending).
+
+## GENERATION PROMPTS FOR THE GUARDIAN
+**PROMPT M-1 (exterior approach — Omni 1.2 Flash, Ingredients, 8 s, download 4K):**
+"Cinematic travelling shot, one continuous move: gliding at walking height through a
+golden medieval town street at dawn — cobblestones, timber houses, lanterns still lit —
+the street rises gently and the magnificent Grand Library reveals itself ahead, a great
+domed stone building with carved arches and glowing windows; the camera approaches its
+grand staircase and stops before the towering wooden doors. Warm golden light, drifting
+mist, premium cinematic detail, no text, no subtitles, no people."
+
+**PROMPT M-2 (interior arrival at the chamber doors — Omni 1.2 Flash, 8 s, download 4K):**
+"Cinematic travelling shot inside a magnificent ancient library: the camera glides down
+a long aisle between two storeys of towering bookshelves, brass ladders and shafts of
+golden light, then turns toward a pair of tall chamber doors at the aisle's end, warm
+light glowing beneath them; the camera slows and stops before the doors as dust motes
+drift in the light. Premium cinematic detail, dark and golden atmosphere, no text,
+no subtitles, no people."
+
+When M-1 / M-2 land, they drop into `media/` as additional movements without
+rebuilding the player (the playlist is data-driven at the top of the page script).
