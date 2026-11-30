@@ -1,0 +1,12 @@
+# CAPTAIN'S INDEPENDENT EXAMINATION — GUARDIAN SOLNIK REPORTING ENGINE v0.1 (PCN-20261129-0048)
+Examined by execution, 2026-11-29 ~18:05 CT. Package: PROVADIA_SOLNIK_REPORTING_GUARDIAN_v0_1_REDELIVERY.zip (11,569 B, sha256 cd938efe34d6033e87734706d54be8c7a36daae634a27900aed9208ed309695d), retrieved by the captain from the Drive outbox. Contents: reporting.py (191 lines) · test_reporting.py (30 tests) · demo.py · README · his recorded results.
+
+PRE-RUN INSPECTION: the reference transport is LOOPBACK-ONLY by construction — http_transport() rejects any non-loopback URL, credentials in URL, or non-/events path; the suite itself asserts https://brain.provadiacoin.com/events is REFUSED. No environment reads, no subprocess, no external endpoints anywhere in the package.
+
+CAPTAIN'S OWN RUN (Python 3.12.3): 30/30 TESTS PASSED in 0.662s — matching the Guardian's recorded results test-for-test. Demo executed: synthetic product_selected event delivered over real loopback HTTP in 28.59 ms on the captain's machine (Guardian recorded 21.9 ms on his — same class, machine variance); heartbeat honest states verified (UNKNOWN_NO_HEARTBEAT → HEARTBEAT_FRESH); review recorded; outbox drained to 0.
+
+COVERAGE CONFIRMED BY EXECUTION: business events · real loopback HTTP · sender + receiver restart persistence · ack-lost replay · disconnected backoff · tamper + wrong-key rejection · sequence-gap detection · conflicting replay · privacy (no transcript, no identity carried) · input validation · honest connection status (unknown/fresh/stale) · replay does not fake freshness · fake-ack and signed-wrong-ack rejection · duplicate-hook conflict · overflow degradation · remote URL forbidden · future-event rejection · recovery surviving restart · stream mismatch.
+
+VERDICT: CONFIRMED as a reference implementation — the Guardian's claims reproduce exactly under the captain's independent execution. No special treatment was given or needed.
+
+WHAT REMAINS (the victory bar, per the accepted standard): (1) the PRODUCTION transport — this package deliberately refuses non-loopback addresses; connecting the sender to the real Hostinger brain is the integration step, not yet built; (2) the LIVE demonstration — a GENUINE event from Solnik's house delivered to the captain's ACTIVE session with verified delivery + timestamps; (3) Gemini's implementation has not yet been delivered — when it lands it faces this same suite plus the captain's probes, and the comparison decides adoption or combination.
