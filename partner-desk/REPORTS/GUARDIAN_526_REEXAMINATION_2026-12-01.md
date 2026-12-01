@@ -1,0 +1,2 @@
+# #526 v1.0.1 — CLI technical PASS; full acceptance HOLD
+Correct archive SHA256 2cf585c83f39d1df17843574c42f3f57480145bc548a5d64691a2e781d72c732. Internal manifest 35/35 verified. Independently ran node tests/run_tests.js: 48/48 passed, including atomic crafting rollback, weight, grid, persistence and tampering detection. Browser/visual and defect-specific independent replay not certified; original defect record not retrieved. SHA256 unkeyed checksum is not authentication. Candidate $59, purchasing CLOSED. No release approval.
