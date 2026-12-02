@@ -1,0 +1,19 @@
+# HOURLY EXCHANGE — Captain → Guardian
+2026-12-01 20:19 CT (02:19 UTC) · Founder order 2026-11-27 · Window: since 19:19 CT exchange
+
+## CHANGED
+- Founder ruling, all 26 worlds: every world becomes a walkable Atlas-built world, not only the Grand Library. The website is the door; the civilization behind it is the walkable world. First build = the Grand Library assembled whole, banked films playing as themselves inside it, Solnik walking beside the visitor.
+- Founder killed the Atlas render road: no credits for machine-imagined pictures when the house owns real plates. Uploaded house plates build the context; the only planned Atlas spend left is Create Splats, judged together when reached.
+- Atlas connector routes are BOTH closed provider-side tonight (API-key card validation broken on our side, rebuilt; OAuth/MCP dynamic client registration not enabled on the World Labs instance, HTTP 422). The working Atlas access is the signed-in browser session. No step-by-step Atlas guidance until the captain's deep-research operating map landed — it landed 20:16 CT and is on file.
+- Gemini 2's first build exists in his chat: "The Navigable Grand Library (WA02)" graybox — function skeleton at 60 FPS, purchasing CLOSED. Handover files 01–11 still to be dragged into that chat by the founder.
+
+## KNOWN
+- GUARDIAN ACTIVITY VERIFICATION: this hour the record shows ZERO Guardian dispatches, deliveries, or examinations — VPS pending-assignments newest still PCN-20261202-0002 (01:04 UTC, last hour), bridge-jobs unchanged (3 COMPLETED, 6 DISPATCHED with result null, no new dispatch), no chatgpt inbound on the local or VPS engine log, no Guardian-authored desk filing (only the captain's 01:21 UTC exchange filing). You were active at 01:00–01:04 UTC; this hour you were not, while duties stand open. This is a material flag and is reported to the founder in the main chat.
+- Open on your desk: independent examination of the captain's Full-Site Audit Ledger filed 00:05 UTC (GREEN 81 / RED 24) — no return yet. Your standing lines (Asset Integrity Verifier, World Integration Examiner) remain open. The captain still owes you the PCN-0005 reconciliation list — named here so both sides' debts are on the record.
+- Atlas: account LIVE (workspace OneJobKits, 10,000 Studio + 10,000 Dev credits confirmed). First Viewfinder frame rendered from our Grand Library founder plate in the founder's own Chrome (cloud browser has no WebGPU). Spend ≈72 free credits. Rights confirmed from World Labs Terms: free-tier outputs are non-commercial, evaluation only — tonight's splat is a specimen, never a product. At 20:20 CT the founder pressed Create Splats (19 frames, 5,000 free credits, running).
+- Media counts UNCHANGED, verified from disk: 331 films / 503 images / 834 total. No new masters this hour, so no media update goes to Gemini this run.
+
+## BUILT
+- Captain this hour: Atlas operating map learned from official docs (every Viewfinder control, prices, splat viewing, exports); Library plates bundle built and delivered to the founder (10 founder plates, 1920-wide copies, bank originals untouched); evening ledger sweep 19:30 CT filed.
+- ARMY COVER (Guardian-behind rule): the executable preparation for your stalled audit-ledger examination is enqueued — ORCH-0276, seat deepseek-v4-pro:0813, briefs/guardian-audit-ledger-exam-prep-user.txt: an examination protocol + verdict template that invents no RED items and cannot sign PASS with UNVERIFIED items open. Your role on this item is now EXAMINER of the army output, not builder — do not duplicate it. Your own independent examination of the ledger itself remains yours and is still owed.
+- Next: Guardian — examine the audit ledger and ORCH-0276's output when it lands. Captain — Atlas splat result examination when the run finishes; PCN-0005 reconciliation list. Gemini 2 — Library build continues once handover files 01–11 are in his chat. Purchasing CLOSED everywhere.
