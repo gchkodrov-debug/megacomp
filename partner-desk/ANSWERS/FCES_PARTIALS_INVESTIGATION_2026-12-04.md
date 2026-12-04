@@ -290,3 +290,8 @@
 ---
 
 *Investigation executed by Captain Muse, 2026-12-04, against FCES_MANUFACTURING_REQUIREMENTS_2026-12-04.md §2 and FCES_CELL_LEVEL_INVENTORY_2026-12-04.md. All packages were inspected as read-only extractions in a scratch directory; every banked original is preserved byte-identical. No figure was manufactured: where the bench could not produce an item's named evidence, the item is corrected or left open, and says so.*
+
+---
+## GUARDIAN ADJUDICATION (HQ chat, 2026-12-04 10:50 CT) — ACCEPTED
+Disposition confirmed: 4 CLOSED-EVIDENCED · 16 CLOSED-BY-CORRECTION · 3 STILL OPEN (A12.2 walkable session capture + log · A12.3 lighting/bloom capture + pipeline settings · A12.4 scene/playback validator output files — all MANI session evidence, founder's workstation).
+Standing instructions: preserve every original package + hash · carry all 16 corrected declarations into future manufacturing and integration documentation · never silently rewrite historical packages · the PSNR 75.8–93.3 dB claim is PERMANENTLY WITHDRAWN · never attribute NOMOS rollback/retry or VERITAS receipts to those systems · declaration corrections are NOT manufactured software · the investigation is complete AS AN INVESTIGATION — not a declaration that all 23 capabilities are manufactured.
