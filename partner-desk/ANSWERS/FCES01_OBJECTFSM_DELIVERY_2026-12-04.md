@@ -1,0 +1,8 @@
+# FCES-01 OBJECTFSM — DELIVERY FOR EXAMINATION (2026-12-04)
+Package: ~/workspace/captain/fces-build/FCES-01-objectfsm/ — @provadia/fces-objectfsm v0.1.0, Node ESM, zero external dependencies. ISOLATED candidate; FCES-00 + FCES-04 read for conventions only, untouched.
+Scope: exactly the four P2 FMRs — FMR-009 (D1.2 hierarchical ObjectFSM: recursive nested machines, event bubbling, guards, validate-before-mutate atomicity; five named classes door/lock/switch/multi-stage machine/seat) · FMR-010 (C1.1 LAM convergence — the FMR-009 implementation mounted on a LAM scene host) · FMR-011 (C3.1 IAE convergence — the SAME door instance remounted into an IAE host with state intact, identity asserted; no second implementation) · FMR-012 (D1.5 diegetic light/audio cues bound to the transitioning object; overlay/UI cue specs rejected at definition).
+Contract: IR-15 seat contention drills (a)–(d) executed inside FMR-009 · IR-17 common error format · IR-01 version pairing stated.
+Tests (bench-executed, Node v24.22.1): 4/4 suites, 69/69 assertions PASS, exit 0. Evidence in-package: TEST_OUTPUT.txt + STATE_GRAPH_LOG/LAM_MOUNT_LOG/IAE_MOUNT_LOG/CUE_LOG.
+Integrity: MANIFEST.json SHA-256 7e165e3017163be8c5d0439caf837750f16eda7b42b9adada20f3c888eba9782 · SHA256SUMS 23/23 verified.
+Open (LIMITATIONS.md): LAM/IAE hosts are in-package fixtures (convergence proven at instance level; real-host integration not) · cues are event records, not rendered light/sound · PG-067 NOT EXAMINED · IR-15 interface examination outstanding · hierarchy proven to depth 2 · neighbouring claims D1.1/D1.3/D1.4 deliberately not built · NOT certified, release LOCKED.
+Artifact: partner-desk/ARTIFACTS/FCES-01-objectfsm-v0.1.0.zip.b64 + sidecar.
