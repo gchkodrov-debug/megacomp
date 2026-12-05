@@ -1,0 +1,95 @@
+# PROVADIA — Guardian evidence locator, 2026-12-05
+Companion to the continuity handover. IDs are Drive file IDs; open via connector by ID or `https://drive.google.com/file/d/<ID>/view`. Historical artifacts remain unchanged. Where no full SHA is supplied, get metadata and verify bytes before using. This index is not an examination of every listed file at this checkpoint. Use master and dated adjudications for current authority.
+
+## Current master and key architectural sources
+| Artifact | Drive ID | Scope |
+|---|---|---|
+| Free-first 38-world master | 1DBULHZN47VmGgN9PdGduI3T5Qm1akHFx | Latest located, actual SHA 7c3221609b7601e3992f15bedae4a9432da6161d814292b52bbcc78f7b8459a8; proposed architecture |
+| Free capabilities/dual signature addendum | 1X9-KhtthO-V_da-_11UKFylZA-v5Qxmr | Founder requirements |
+| Original dual signature order | 145gfFvDfgUSC_hK3EKmBdVpqHSNOmZXK | PCN-20261128-0132 |
+| #501 historical live test report | 1IKzP29S3Q24UVy-u0MsTkhENQQj8gKvT | Recover actual original revision |
+| Solnik inside research | 1CAh56JRLBsA845nKul8Fa-e3PznmYhjl | Historical |
+| Google Library master | 1I8HU_YCnuILwfImdY94proCu83sX0qpe | 95609 B, SHA a1c6887ed361ce0675b500546c6567bb9a598847ccbe78fde1149d8ac6931e95 |
+| WA34 Google Library reconciliation | 1Xfdq_JqTLQkFIj5MM64vM-WFKFePt3Nq | 31652 B, SHA 71c9ece66eba80606c23663a2e343ce149be66b8c212a4a53e065bd7fe98c1ff; PCN0144 design conditional |
+| 35-world master | 1C15c774yiQekFcp-0KmQEf9BOtcaikFF | 85899 B SHA a6d6502cf9acb4c02ac8ddf1f0cedac3b31d8c2fa8a8f646be95b120185e5015 |
+| 35-world addendum | 1h_gxyiRe_rYyMgXdHNeF-b5rKWK6nKvQ | PCN0139 |
+| WA35 reconciliation | 127n8GNduVC_zXn75l98TKM1y6qsWtLKL | 39276 B SHA 14fba8079feb7f6f6490866aba5494b078d79d460da1ecbb11ddac6bb3cb3bb9 |
+| Currency master | 1D0WEW-rVlzZg_d84-8WD1y4g6iSkPXyO | 76148 B SHA a22cdde43d4917a6514f7e93f0a47f5de70afb4f6ee580db746ebee76ab6fa72 |
+| Marketplace master | 1NcL58e_s7JFu6lKdYLwMSypV_Q8eVQtM | 72095 B historical |
+| WA26 marketplace design | 1zjAVY9sb4aLQDtMD-a9bwQsOHmthTO9_ | 36664 B SHA 86e51e34551615fed7cfd876eb846ae6795e021652398e1b891405a8c5a02364; conditional design |
+| Residence master | 1cDzfnRFmThvUqUZ8EjKaphYRx6N-bhtU | 60306 B SHA b11d8b7f575c5ef305beb9889c73dbf0b2df7a4b58d320dd4552b83d737f460f |
+| Residence addendum | 1CK7gr1P0tjJRuT0XUaPzJp_meGer9uRg | SHA 118bbffe8651c715e4347dea330ee5c036cd96e30fed9ed52b02572cbec439b5 |
+| Residence reconciliation | 1rVkAF4hSV3xK46AJ_Bae4nsT8oAMHNAn | 31785 B; twelve questions |
+| Security master | 1S9EliP_QR0LUegVUC1_m6KKQGtfquujv | 51897 B SHA 7cae2ca4069b6bb285f90f0a781b30f017c048d190ec2e1ed464399d2a4c39b4 |
+| Authenticated entrance addendum | 1lMUrVAdhgr5qafpF3MnXUJA6iIhjsGqb | PCN0116 |
+| Entrance design | 1plDwz2H6OFpu6KyQq0_11SxDDxr8--2R | Conditional design |
+| Personal shield design | 1njPR8GWwNh36TnYwSf9q8Nok4H4dIe8a | Conditional design |
+| V3 construction master | 1me9YA-g4eDbSpGWMxlSfXl2sgkioxlJd | 30804 B SHA fbcc3f281524320b9f57d4653d714d88063a3d6cef9f2b53b0f0e5ac87bc356f |
+
+## Current product evidence and private founder review
+| Artifact | Drive ID | Expected SHA256 / state |
+|---|---|---|
+| Portable Part1 latest | 1gLDnCEQUDiEcGz_vv6Br2RYcauUjnIWc | 491744c2f831a93c88e8d201408d58497a0aa9055ead36cbcdd1c30fc0b5b48b |
+| Part2 #595 app | 18J_DvURz3SUsFu6SwW_ThzQdgZwQHk0Z | da5e5880cb6a7b9386cbc7537ba3ea575f9968412e50c7c97d32d71060582b3a |
+| Part3 #595 ZIP | 1c3d-H5K84D29PqnF03vOBoNz6EUX1jVs | 2e888d4b8a2ec9b1fcc80a2779cc7dc4f3438ad7b0aff8824abb3c7ac8da74ca |
+| Part4 #595 film | 1MgfDxunLJEbpHr7toxvOuGSY8IRXq45u | a75212af2cd271a5d1387352113bd935670d5aa8ae6e86125ded56ac854d8607 |
+| Portable index | 1tk5daK_HiNe_ipN_jE_zLbHe1gl0lpPN | 164 rows; 7 partial staged |
+| Portable record | 1uCx7wnIzHe2qUqk2NMLN4saXjHyMHfzM | Scope labels PCN0138 |
+| Completion return register | 19XrQEdDCZVwFhHtL-NPGE6WntL1AnP_5 | PCN0127/0128 actual source-package table |
+| #635 frozen merged V2 | 1nS-aGIyAnLwZCxlEXgK_9mxXGI-RPgT- | 56f49d05bffbe7d1412191d7880d82b14613eec2db919478583f8c2d55c11b1d |
+| #635 sentence record | 1-3yWsL9wSoJiGS2SPFsGoS0L6SM_ED96 | Targeted correction |
+| #635 merged V1 | 1173dWD4Gmf1mO2kNqjxxdxY1yjPEQZKG | aadb6339c55461c0ac5564cadacdaead45e9903b693f004c64d804bcb851e577 |
+| #635 merge record | 196SqA8vKgZaCFuXQFU45jRERwupNFDam | Candidate comparison |
+| #635 V3 fallback | 1uh175JXtZz_naAPEHaQd2_WF3MY9QHGu | 4f0cb2e51dd404e1a4ca452a085b8e52e6e0beb37be702cd8b0371159dd15a26 |
+| #635 V2 predecessor | 1JeIeLKhtV0gh6i5qO3DsRAC2408Gm7Ic | cd7445273ad57cf054f123fab6c46ed0259c1fd9ab0fd29087fcb27425e007df |
+| #652 frozen key-free V2 | 178yKWl5E1fSx57M-ohq521n4IkNPFT7x | ad79ec0bfe2329a68b5118ac4eb7e1da53bb4acd83cd70c7d176d539f8a52cbb |
+| #652 reconciliation | 1wHll1RfNMOF7HxcoWNH0tgOkmVsDNt6q | Stage gates repaired |
+| #652 key-free V1 | 1mbnisLjdly6MoEyD3q6GXZILNx_KRMQg | 9c8fc7d2677efe896ff8d0fa00f6774535900c3ac20a76af5f689e72ea08d7f1 |
+| #652 key-free record | 1jdPXWJrCipDj6XP7Z9wyqIFpkKrZAayy | Offline functional preservation |
+| #652 live candidate V2 (NOT qualified) | 135sq79IbclSFaBskCuU9sWBHCdQj3_pe | a1dda6f88a9cca3331089582c615d79486963696f602e2a40e90d64321874e2e |
+| #652 live candidate V1 (NOT qualified) | 1A3BMMB7-qcBk5rO_RaqLSjkci_FxBgJq | 4b3a5c3022ee287c00c5ff65c135348b44556719bc8b6b416fdcb63927d80b7e |
+| #653 V4 | 1yn3LhutuTgF68d8WDVcJuTLN_yCDfu6l | ab7b1670f2e88d9a27064269d38b9423c8a870296857e9d4c02cda24a0682ccc |
+| #653 record | 1oBdSNKZYVpehFMh5ynn4BO7hUo3m24Ay | PCN0120 |
+| #631 V2 | 1NInR8olGZmHrPYI_mRA0qAfr09NAMEYf | ff871b9c3d3938ddc3e62a5f455a4c0a796f47cbe95a9ddec7ca4f589bc1bdf0 |
+| SC002 V3 | 1N4E2DikxoTdZyf9QfcapY9MlXGearGQF | 066bb8c5e24e1247e7f98b9f6af9f4c5e4a247a6c2496946ce2f61ce6ab3847f |
+| SC002 record | 1D2jpO5yy30KkkanbAj6QJJrJwgGDPHE7 | Accepted 33-world registry only |
+| Fleet Wave A | 1x6dOtffPPJA4Yw17FC56mbESL_ur-GT_ | 9fa72bcacf3bf8a54da0d24f150db18343f5bb2e2d48f11381a40736f8db8013 |
+| Wave A followup | 13DU6nIplqyy3t68FRFDJeFh8_SGjb3AY | Historical |
+| Fleet Wave B | 1pg3rEmiGifhq-pO4t1M9xkLhvVJGbmi_ | 19d43f6140af02ac72b4d8609f8ae0f5fd79210e9970d70fd1676999f035d1b2 |
+| Unified V1 | 1cP9AcAOmIVbvrXc86PoC6jZkXwsk37I4 | ccc5ac11274d4f4dbd180a62f593b5e4f457eaf9c19f16e53435001a7a9630be |
+| Unified V2 part aa | 1_Tx9cLEHlRA7aLkrQyhQd23ULot7ddOi | bf686bb00b58401407e8f4aa5d47971ab1d1062034dc7513f1fdd50c82307dad |
+| Unified V2 part ab | 1Ds4fTpkTNcpVY-8DzYxWqFYf1_vG3Hb0 | 81739aa8487193036a81b3f2cf5d968cba1865c65b2ca7c68003e52ef2d30e58 |
+| Unified V2 split manifest | 1H6-0lrhhtBJTRWEtH8Vw8sSwdYM1VBZK | concat aa then ab; whole SHA 5d7c4b35462031359ca18c968c7b0b29d0fcd64913b41b876805814532de7097 |
+| Unified V2 record | 1extNVcZjXaWL8krd-0Cyhk2aa8kmzeW2 | 258/258 independent targeted |
+| #605 V2.1 | 1lRm9d9CjLafZJ-K-pv4mQniVZAgN5oXe | 909cbeeb67f98be995020d06b15112e7001320f637fa623d980043d5efed8324 |
+| #605 V2.2 | 1By5lTMBW6l1Ayn1NmG4lQhrIIi47_9kQ | abdfe878904b2f2d91efdbdf9e9f09facf3d1a36281647d86cdc5c308f42b15b; scoped lifecycle, live endpoint HOLD |
+| #605 V2.2 record | 1MubbmUl8tx7ucv5hCjvA1pQ1xEmTARUx | 5553B SHA35088cc7a72704dfcc1c5868f4dc402aedec0a165451308996e9364a0c2023b8 |
+| #606/#605 findings | 1x2m7T6ik-7rvIpa8gTp0U5D9S5RqxnwW | Scope limited VM evidence |
+| Wave C transport record | Search WAVE_C_RECORD.md | Historical; resolve exact metadata |
+
+## GPU, security, native construction, archive
+| Artifact | Drive ID | Scope |
+|---|---|---|
+| GPU raw timings | 1vIPWQCgpsyjmYozZv0QJF9FGFa8fzaSG | SHA ca41d494ea93e0ea2b131c7b5aaa64e4a4e7cb83fbcc2c64baee7b92f663f449 |
+| GPU pilot report | 1NDlAbvP6kdHD6kZXlNTPxl8w7OaOksnv | SHA c2e65a73633e72cf4e41cce97ce97c3aee6108b88ced199316b32f971674699d |
+| Canvas earlier pilot | 1LADxFEJgl_le_6_G-YsOpo6uRwktUDbY | Conditional q92 comparison, manufacturer report |
+| Solnik security architecture V1.1 | 1TY5FnnbYl8ecHrnAs8G6efANn_jt8K7Cz | SHA 8d6d9add734eb2c72495f60fcc00797d2f80ff28795526e497ca39fff2b14e84 |
+| Solnik live dossier | 1EtEKAXd5t3T3XQcRNqtc7feYhpKD8fqu | Greeting proof synthetic; live inference unqualified |
+| Gateway V2 | 1EzKY20NYz18v7_JgDEfNCXnw001N2DG7 | SHA 88cd73c8ea6640a7ba9f7fc60e6fcabc64b1cace88da3988a36bea4ace8e3f95 |
+| Receipt R2 | 1QzyPf9DaYajbiTDziij0JFQ2y_eaYe_o | SHA c59ace4e0999a613d9550695a54714cde56ec77367b95f9b3acbc565fadb4536 |
+| PG070 V2 rehearsal | 1sRVwO_ciLrmIhKLDQONdEXgpq6-VF3rs | SHA 6df74dc1639d907738b8daa87eaacf62b25f5d24a4483743f05d5e416e7a3a50 |
+| PG070 results | 1SI5MyBMMGHhtmSlH9ddD-JwVLUVwrMwW | Synthetic scope |
+| PG070 v2.3 | 1mSHjxLgN0QsDvmWW3AEJGBWP_ejcE_bF | Historical environment hold |
+| Codex native MANI R6 | 1OXxbYdFBbs2S4A8MhreovytTj556QC3R | Verify actual metadata and source; physical phone qualification open |
+| Gemini Drop002 | 1ZmO0C97Ec3F5FdG77dkWdaLZG0sieyiz | 34/34 reported/checked prior |
+| Golden Archive crosswalk | 1TaTJ4MqtEblAYl92g6bSORQva0lW9M79 | 1486 Takeout files |
+| WA09–25 entrance queue | 1RK3DpJP8o3IUiMcJ82R0yS1OuDMP1cy6 | 17 films, WA24 conflict |
+| Shield sealed WA33 register | 1KBWpbO8o-qEk8Xl3rpCjldfZjGtZrtgf | Historical identity |
+| Shield original selection | 1gWs-iQkstSIVuS9NiRAAMmPrpsWXJreH | Historical 15 film review |
+| Film collision report | 1kQ-aq8-GGJIq7yOtNgb9-plfBuBirb0k | Preserve prior assignment history |
+| S05 replacement report | 15--Kdvk42WNRcgkZUz2_nPIHjN6snPNS | Typewriter |
+| S09 replacement + S05 confirmation | 1J4TJQJXwI3n1sX9fucUr2Vt0FcvzrJe4 | Brass Printing Press |
+| Initial fleet security scan | 1373wAspvftjTlS9XB7EnBN9rQTlQP6O2 | 154 inventory |
+| Initial scan CSV | 1lNQx-XRAN2e2rnkEoRoM62GRXx002lLa | Historical |
+
+Private review assembly: extract all four portable ZIPs into the same folder, open INDEX.html; if local HTTP required run `python3 -m http.server --bind 127.0.0.1` from extracted folder. Seven entries exist; actual browser/device operation not certified. Do not expose local server publicly. For any new version, independently verify exact ZIP and SHA, ensure index references correct package, preserve evidence and original source. For a missing ID, search by exact filename and use actual returned ID, never invent one.
